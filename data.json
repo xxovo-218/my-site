@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-08-12",
+        "text": "第一条随笔文字，可以写任何想说的话。",
+        "mediaType": "image",
+        "src": "assets/demo.jpg"
+    },
+    {
+        "date": "2026-08-11",
+        "text": "短视频测试，支持mp4播放",
+        "mediaType": "video",
+        "src": "assets/demo.mp4"
+    }
+]
